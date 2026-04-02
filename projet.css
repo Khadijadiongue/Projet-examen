@@ -1,0 +1,387 @@
+body{
+margin:0;
+font-family:Arial;
+background:#F5F0E6;
+color:#3E2723;
+}
+
+header{
+background:#5C4033;
+padding:20px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+text-align:center;
+padding:80px 20px;
+background:#EADBC8;
+}
+
+.hero img{
+width:200px;
+border-radius:50%;
+margin-top:20px;
+}
+
+section{
+padding:50px 20px;
+text-align:center;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:25px;
+width:250px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+form{
+display:flex;
+flex-direction:column;
+width:300px;
+margin:auto;
+gap:15px;
+}
+
+input, textarea{
+padding:10px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+background:#5C4033;
+color:white;
+padding:10px;
+border:none;
+border-radius:8px;
+}
+
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f8f3ed;
+}
+
+/* MENU */
+header{
+    background:#5c4033;
+    padding:20px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:beige;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* PRESENTATION */
+.presentation{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+    padding:80px;
+}
+
+/* PHOTO */
+.cadre-photo img{
+    width:250px;
+    height:250px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* TEXTE */
+.cadre-texte{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    width:450px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.cadre-texte h2{
+    color:#5c4033;
+}
+
+.cadre-texte h3{
+    color:#8b5e3c;
+}
+
+.cadre-texte ul{
+    padding-left:20px;
+}
+
+.competences-box{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-top:20px;
+}
+
+.mini-cadre{
+    background:#f5ebe0;
+    padding:12px 18px;
+    border-radius:12px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.1);
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.mini-cadre:hover{
+    background:#5c4033;
+    color:white;
+}
+
+/* Couleurs principales */
+:root {
+    --beige: #F5F0E6;
+    --marron: #5C4033;
+    --marron-clair: #8B6D5C;
+    --blanc: #FFFFFF;
+}
+
+/* Reset simple */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: var(--beige);
+    color: var(--marron);
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background: var(--marron-clair);
+    color: var(--blanc);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+/* Form section */
+.contact-form-section {
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+/* Formulaire */
+.contact-form {
+    background-color: var(--blanc);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid var(--marron-clair);
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--marron);
+    outline: none;
+}
+
+/* Bouton */
+.contact-form button {
+    background-color: var(--marron);
+    color: var(--blanc);
+    border: none;
+    padding: 15px 25px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: var(--marron-clair);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .contact-form {
+        padding: 30px 20px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+}
+:root {
+    --beige: #F5F0E6;
+    --marron: #5C4033;
+    --marron-clair: #8B6D5C;
+    --blanc: #FFFFFF;
+}
+
+/* Reset simple */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: var(--beige);
+    color: var(--marron);
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: var(--marron-clair);
+    color: var(--blanc);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+/* Section Projets */
+.projects-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Cartes de projet */
+.project-card {
+    background-color: var(--blanc);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.project-info {
+    padding: 20px;
+}
+
+.project-info h2 {
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+
+.project-info p {
+    margin-bottom: 15px;
+    color: #6b4f3a;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: var(--marron);
+    color: var(--blanc);
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--marron-clair);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    .project-card img {
+        height: 180px;
+    }
+}
+body{
+font-family:'Poppins', sans-serif;
+}
+
+h1,h2,h3{
+font-family:'Playfair Display', serif;
+}
